@@ -1,0 +1,10 @@
+# Web Application
+streamlit==1.41.0
+# Data Processing & Math
+pandas==2.2.0
+numpy==1.26.0
+# Machine Learning & NLP
+scikit-learn==1.4.0
+# API & Utilities
+requests==2.31.0
+urllib3==2.1.0
